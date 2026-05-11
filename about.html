@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GS BUMBA TSS</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(to right,orange,#ffcc70)
+}
+
+header{
+background:linear-gradient(to right,#000,#333);
+color:orange;
+padding:20px 0;
+text-align:center
+}
+
+header img{
+display:block;
+margin:auto;
+}
+
+header h1{
+margin:10px 0;
+font-size:45px;
+letter-spacing:2px
+}
+
+nav{
+background:#111;
+padding:10px;
+margin-top:10px
+}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s
+}
+
+nav a:hover{
+color:yellow;
+border-bottom:2px solid yellow
+}
+
+.hero{
+height:250px;
+background:url('img.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-shadow:2px 2px 5px black
+}
+
+.hero h2{font-size:35px}
+
+main{
+max-width:1000px;
+margin:30px auto;
+padding:20px
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+text-align:center;
+transition:.3s
+}
+
+.card:hover{
+transform:translateY(-5px)
+}
+
+button{
+margin-top:10px;
+background:#2c7a2c;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+transition:.3s
+}
+
+button:hover{
+background:#256625;
+transform:scale(1.05)
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px
+}
+
+footer a{
+margin:0 10px;
+text-decoration:none;
+color:orange;
+font-weight:bold
+}
+
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="img.png" alt="logo" height="10";width="10">
+<h1>GS BUMBA TSS</h1>
+
+ <nav>
+    <a href="home.html">Home</a>
+    <a href="trades.html">Trades</a>
+    <a href="STAFFD.html">Staff</a>
+    <a href="list of trainer.html">Trainers</a>
+    <a href="announciment.html">Announcements</a>
+    <a href="facilities.html">Facilities</a>
+    <a href="about.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<h2>Welcome to GS Bumba TSS</h2>
+</div>
+
+<main>
+
+<div class="grid">
+
+<div class="card">
+<h3>About Our School</h3>
+<p id="story">Click below to learn more about our school.</p>
+<button onclick="showMore()">More</button>
+</div>
+
+<div class="card">
+<h3>Our Programs</h3>
+<p>Software Development, CSA, ICT & Multimedia</p>
+</div>
+
+<div class="card">
+<h3>Facilities</h3>
+<p>Modern labs and classrooms for better learning.</p>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+<p>Contact GS Bumba TSS:</p>
+<a href="https://www.instagram.com">Instagram</a>
+<a href="https://www.facebook.com">Facebook</a>
+<a href="https://www.twitter.com">Twitter</a>
+<p>&copy; 2026 Bumba TSS</p>
+</footer>
+
+<script>
+function showMore(){
+document.getElementById("story").innerHTML=
+"GS Bumba TSS was founded in 1980 and continues to provide quality technical education for students in Rwanda.";
+}
+</script>
+
+</body>
+</html>

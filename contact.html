@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - BUMBA TSS</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(to right,orange,#ffcc70)
+}
+
+header{
+background:linear-gradient(to right,#000,#333);
+color:red;
+padding:30px 0;
+text-align:center
+}
+
+header h1{
+font-family:Algerian;
+font-size:45px
+}
+
+nav{
+background:#111;
+padding:12px;
+text-align:center
+}
+
+nav a{
+color:white;
+margin:0 12px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s
+}
+
+nav a:hover{color:yellow}
+
+.hero{
+text-align:center;
+padding:30px;
+color:#333
+}
+
+.hero p{
+max-width:800px;
+margin:auto;
+line-height:1.6
+}
+
+main{
+max-width:900px;
+margin:20px auto;
+padding:20px
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+margin-bottom:20px
+}
+
+ul{
+padding-left:20px;
+margin-top:10px
+}
+
+button{
+margin-top:15px;
+background:green;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+transition:.3s
+}
+
+button:hover{
+background:darkgreen;
+transform:scale(1.05)
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px
+}
+
+footer a{
+color:orange;
+margin:0 10px;
+text-decoration:none
+}
+
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CONTACT US</h1>
+</header>
+
+ 
+<nav>
+    <a href="home.html">Home</a>
+    <a href="trades.html">Trades</a>
+    <a href="STAFFD.html">Staff</a>
+    <a href="list of trainer.html">Trainers</a>
+    <a href="announciment.html">Announcements</a>
+    <a href="facilities.html">Facilities</a>
+    <a href="about.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+<p>
+GS Bumba TSS provides quality technical education including Software Development,
+Computer Systems & Architecture. Our goal is to prepare students for the future
+and contribute to Rwanda’s development.
+</p>
+</section>
+
+<main>
+
+<div class="card">
+<h2>Contact Information</h2>
+<ul>
+<li>Phone: 0789655321</li>
+<li>SMS: 0788996644</li>
+</ul>
+
+<h3>Social Media</h3>
+<ul>
+<li>Instagram</li>
+<li>Facebook</li>
+<li>Twitter</li>
+<li>WhatsApp</li>
+</ul>
+
+<button onclick="showMore()">More Info</button>
+<p id="story" style="margin-top:10px;color:#333"></p>
+</div>
+
+</main>
+
+<footer>
+<p>Follow us:</p>
+<a href="https://www.instagram.com">Instagram</a>
+<a href="https://www.facebook.com">Facebook</a>
+<a href="https://www.twitter.com">Twitter</a>
+<p>&copy; 2026 Bumba TSS</p>
+</footer>
+
+<script>
+function showMore(){
+document.getElementById("story").innerHTML =
+"GS Bumba TSS was founded in 1980 and continues to provide technical education for national development.";
+}
+</script>
+
+</body>
+</html>
